@@ -254,6 +254,7 @@ main h5 {
 .squid-game-img {
   height: 30vh;
   width: 25vw;
+  border-radius: 1rem;
 }
 
 .play-btn {
